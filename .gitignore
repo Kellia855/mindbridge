@@ -33,13 +33,11 @@ db.sqlite3-journal
 /staticfiles
 
 # Environment
-.env
 .venv
 env/
 venv/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -49,3 +47,5 @@ venv/
 # Database
 *.sql
 *.sqlite
+config.bat
+node_modules
